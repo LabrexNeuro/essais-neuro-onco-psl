@@ -2,7 +2,7 @@
    Pour modifier le dossier : corriger les CSV puis refaire la conversion dans la page « Études en cours ». */
 
 window.DOSSIER_META = {
-  "majLe": "2026-11-18",
+  "majLe": "2026-12-16",
   "responsable": ""
 };
 
@@ -28,7 +28,7 @@ window.PROTOCOLES = [
       "objectif": 411
     },
     "document": "https://clinicaltrials.gov/study/NCT05904119?term=LEGATO&viewType=Card&intr=%20Lomustine%20&rank=1",
-    "majLe": "2026-11-17",
+    "majLe": "2026-10-30",
     "criteres": [
       {
         "type": "inclusion",
@@ -313,7 +313,7 @@ window.PROTOCOLES = [
       "objectif": 10
     },
     "document": "https://clinicaltrials.gov/study/NCT06622434?term=Litenimod%20temozolomide%20&viewType=Card&rank=1",
-    "majLe": "2026-11-17",
+    "majLe": "2026-10-30",
     "criteres": [
       {
         "type": "inclusion",
@@ -1519,7 +1519,7 @@ window.PROTOCOLES = [
     },
     "statut": "clos",
     "document": "https://clinicaltrials.gov/study/NCT06388733?cond=Glioblastoma&term=niraparib%20&viewType=Card&intr=temozolomide&rank=3",
-    "majLe": "2026-11-07",
+    "majLe": "2026-12-16",
     "criteres": [
       {
         "type": "inclusion",
@@ -1604,7 +1604,7 @@ window.PROTOCOLES = [
       "objectif": 500
     },
     "document": "https://clinicaltrials.gov/study/NCT03663725?cond=Glioblastoma&term=STRATEGLIO&viewType=Card&rank=1",
-    "majLe": "2026-11-07",
+    "majLe": "2026-12-16",
     "criteres": [
       {
         "type": "inclusion",
@@ -1864,7 +1864,7 @@ window.PROTOCOLES = [
     },
     "statut": "clos",
     "document": "https://clinicaltrials.gov/study/NCT04471844?cond=Glioblastoma&term=Optune&viewType=Card&rank=3",
-    "majLe": "2026-11-07",
+    "majLe": "2026-12-16",
     "criteres": [
       {
         "type": "inclusion",
@@ -2102,9 +2102,9 @@ window.PROTOCOLES = [
       "email": "",
       "tel": ""
     },
-    "statut": "en_preparation",
+    "statut": "ouvert",
     "document": "https://clinicaltrials.gov/study/NCT07100730?cond=Glioblastoma&term=TLX101-Tx%20&viewType=Card&rank=1",
-    "majLe": "2026-11-07",
+    "majLe": "2026-12-16",
     "criteres": [
       {
         "type": "inclusion",
@@ -2575,9 +2575,9 @@ window.PROTOCOLES = [
       "email": "",
       "tel": ""
     },
-    "statut": "en_preparation",
+    "statut": "ouvert",
     "document": "",
-    "majLe": "2026-11-07",
+    "majLe": "2026-12-16",
     "criteres": [
       {
         "type": "inclusion",
@@ -3361,7 +3361,7 @@ window.PROTOCOLES = [
     "resume": "Décrire l’efficacité et la tolérance du glucarpidase chez des patients avec retard d’élimination du MTX ou risque de toxicité du MTX",
     "phase": "IV",
     "pathologie": "Lymphome cérébral primitif",
-    "promoteur": "",
+    "promoteur": "APHP",
     "investigateur": "K. Hoang-Xuan",
     "identifiant": "",
     "contact": {
@@ -3369,7 +3369,7 @@ window.PROTOCOLES = [
       "email": "",
       "tel": ""
     },
-    "statut": "en_preparation",
+    "statut": "ouvert",
     "document": "",
     "majLe": "2026-11-07",
     "criteres": [
