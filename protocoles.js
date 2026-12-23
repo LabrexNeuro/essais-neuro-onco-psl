@@ -2,7 +2,7 @@
    Pour modifier le dossier : corriger les CSV puis refaire la conversion dans la page « Études en cours ». */
 
 window.DOSSIER_META = {
-  "majLe": "2026-12-16",
+  "majLe": "2026-12-23",
   "responsable": ""
 };
 
@@ -202,13 +202,13 @@ window.PROTOCOLES = [
       "email": "nabila.rousseaux@aphp.fr",
       "tel": "01 42 16 04 31"
     },
-    "statut": "clos",
+    "statut": "suspendu",
     "recrutement": {
       "inclus": 18,
       "objectif": 15
     },
     "document": "https://clinicaltrials.gov/study/NCT05902169?term=Sonobird%20&viewType=Card&intr=Carboplatine%2BSonication%20&rank=1",
-    "majLe": "2026-10-30",
+    "majLe": "2026-12-23",
     "criteres": [
       {
         "type": "inclusion",
@@ -3887,9 +3887,9 @@ window.PROTOCOLES = [
       "email": "",
       "tel": ""
     },
-    "statut": "clos",
+    "statut": "suspendu",
     "document": "https://clinicaltrials.gov/study/NCT05503264?term=CIELO&intr=satralizumab%20&viewType=Card&rank=1",
-    "majLe": "2026-11-07",
+    "majLe": "2026-12-23",
     "criteres": [
       {
         "type": "inclusion",
