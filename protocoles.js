@@ -22,13 +22,13 @@ window.PROTOCOLES = [
       "email": "lamine.bernezkallah-ext@aphp.fr",
       "tel": "01 42 16 04 41"
     },
-    "statut": "ouvert",
+    "statut": "suspendu",
     "recrutement": {
       "inclus": 0,
       "objectif": 411
     },
     "document": "https://clinicaltrials.gov/study/NCT05904119?term=LEGATO&viewType=Card&intr=%20Lomustine%20&rank=1",
-    "majLe": "2026-10-30",
+    "majLe": "2026-12-23",
     "criteres": [
       {
         "type": "inclusion",
@@ -307,13 +307,13 @@ window.PROTOCOLES = [
       "email": "nabila.rousseaux@aphp.fr",
       "tel": "01 42 16 04 31"
     },
-    "statut": "ouvert",
+    "statut": "suspendu",
     "recrutement": {
       "inclus": 22,
       "objectif": 10
     },
     "document": "https://clinicaltrials.gov/study/NCT06622434?term=Litenimod%20temozolomide%20&viewType=Card&rank=1",
-    "majLe": "2026-10-30",
+    "majLe": "2026-12-23",
     "criteres": [
       {
         "type": "inclusion",
@@ -2102,9 +2102,9 @@ window.PROTOCOLES = [
       "email": "",
       "tel": ""
     },
-    "statut": "ouvert",
+    "statut": "en_preparation",
     "document": "https://clinicaltrials.gov/study/NCT07100730?cond=Glioblastoma&term=TLX101-Tx%20&viewType=Card&rank=1",
-    "majLe": "2026-12-16",
+    "majLe": "2026-12-23",
     "criteres": [
       {
         "type": "inclusion",
@@ -2236,7 +2236,7 @@ window.PROTOCOLES = [
     },
     "statut": "ouvert",
     "document": "https://clinicaltrials.gov/study/NCT05503797?term=plixorafenib%20BRAF&viewType=Card&rank=2",
-    "majLe": "2026-11-07",
+    "majLe": "2026-12-23",
     "criteres": [
       {
         "type": "inclusion",
